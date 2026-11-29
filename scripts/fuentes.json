@@ -1,0 +1,301 @@
+{
+  "zona": {
+    "nombre": "Cuenca Neuquina, zona de Vaca Muerta",
+    "bbox": [
+      -70.9,
+      -40.6,
+      -67.3,
+      -35.4
+    ],
+    "nota": "Rectángulo en grados (oeste, sur, este, norte) que cubre Vaca Muerta en Neuquén, el sur de Mendoza y el oeste de Río Negro y La Pampa."
+  },
+  "fuentes": [
+    {
+      "id": "produccion-vaca-muerta",
+      "eje": "energia",
+      "titulo": "Producción mensual por pozo de Vaca Muerta (Capítulo IV, no convencional)",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/produccion-de-petroleo-y-gas-por-pozo",
+      "url": "http://datos.energia.gob.ar/dataset/c846e79c-026c-4040-897f-1ad3543b407c/resource/b5b58cdc-9e07-41f9-b392-fb9ec68b0725/download/produccin-de-pozos-de-gas-y-petrleo-no-convencional.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/produccion-vaca-muerta.csv",
+      "filtros": [
+        {
+          "columnas": [
+            "cuenca"
+          ],
+          "contiene": [
+            "NEUQUINA"
+          ]
+        },
+        {
+          "columnas": [
+            "formacion",
+            "formprod"
+          ],
+          "contiene": [
+            "VACA MUERTA",
+            "VMUT"
+          ]
+        }
+      ],
+      "columnas": [
+        "anio",
+        "mes",
+        "idpozo",
+        "sigla",
+        "empresa",
+        "areapermisoconcesion",
+        "areayacimiento",
+        "formacion",
+        "formprod",
+        "sub_tipo_recurso",
+        "tipopozo",
+        "tipoextraccion",
+        "tipoestado",
+        "prod_pet",
+        "prod_gas",
+        "prod_agua",
+        "iny_agua",
+        "iny_gas",
+        "tef",
+        "vida_util",
+        "profundidad",
+        "provincia",
+        "cuenca",
+        "coordenadax",
+        "coordenaday",
+        "fecha_data"
+      ],
+      "unidades": "Petróleo y agua en m3, gas en miles de m3, por mes."
+    },
+    {
+      "id": "pozos-neuquina",
+      "eje": "energia",
+      "titulo": "Pozos de la Cuenca Neuquina con ubicación (Capítulo IV)",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/produccion-de-petroleo-y-gas-por-pozo",
+      "url": "http://datos.energia.gob.ar/dataset/c846e79c-026c-4040-897f-1ad3543b407c/resource/cb5c0f04-7835-45cd-b982-3e25ca7d7751/download/capitulo-iv-pozos.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/pozos-neuquina.csv",
+      "filtros": [
+        {
+          "columnas": [
+            "cuenca"
+          ],
+          "contiene": [
+            "NEUQUINA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "padron-pozos-neuquina",
+      "eje": "energia",
+      "titulo": "Padrón de pozos con fecha de primera producción, Cuenca Neuquina",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/produccion-de-petroleo-y-gas-por-pozo",
+      "url": "http://datos.energia.gob.ar/dataset/c846e79c-026c-4040-897f-1ad3543b407c/resource/5578dd48-d0dd-487e-8ddc-bd3ebb1afef0/download/padrn-de-pozos-de-captulo-iv-con-fecha-de-primera-produccin.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/padron-pozos-neuquina.csv",
+      "filtros": [
+        {
+          "columnas": [
+            "cuenca"
+          ],
+          "contiene": [
+            "NEUQUINA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fracturas",
+      "eje": "energia",
+      "titulo": "Datos de fractura por pozo (Adjunto IV): etapas, rama horizontal, arena y agua",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/datos-de-fractura-de-pozos-adjunto-iv",
+      "url": "http://datos.energia.gob.ar/dataset/71fa2e84-0316-4a1b-af68-7f35e41f58d7/resource/2280ad92-6ed3-403e-a095-50139863ab0d/download/datos-de-fractura-de-pozos-de-hidrocarburos-adjunto-iv-actualizacin-diaria.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/fracturas.csv",
+      "unidades": "Arena en toneladas, agua inyectada en m3, rama horizontal en metros."
+    },
+    {
+      "id": "trayectorias-vaca-muerta",
+      "eje": "energia",
+      "titulo": "Trayectorias de pozos con objetivo Vaca Muerta y niveles de navegación",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/trayectoria-de-pozos",
+      "url": "http://datos.energia.gob.ar/dataset/f5c0b5a5-b402-44d7-8fe0-f9e4fcb78b8d/resource/94741ac7-4f46-4efe-b112-d3f82a4ef7c5/download/trayectorias-de-pozo-vaca-muerta.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/trayectorias-vaca-muerta.csv"
+    },
+    {
+      "id": "pozos-en-perforacion",
+      "eje": "energia",
+      "titulo": "Pozos en perforación por mes",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/perforacion-de-pozos-de-petroleo-y-gas",
+      "url": "http://datos.energia.gob.ar/dataset/7ea2ac77-d7a0-4129-9fbf-6f1a25d94e21/resource/af6838ef-f675-4409-ac6a-e7c391a5dbab/download/pozos-en-perforacin.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/pozos-en-perforacion.csv"
+    },
+    {
+      "id": "concesiones-neuquina",
+      "eje": "energia",
+      "titulo": "Concesiones de explotación de hidrocarburos con su polígono",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/produccion-hidrocarburos-concesiones-de-explotacion",
+      "url": "http://datos.energia.gob.ar/dataset/81cfad0a-4162-4f85-ad71-837f5a5fae57/resource/b6af0c0e-e463-4cb7-b458-373aafc0ac08/download/produccin-hidrocarburos-concesiones-de-explotacin.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/concesiones-neuquina.csv",
+      "filtros": [
+        {
+          "columnas": [
+            "cuenca",
+            "provincia"
+          ],
+          "contiene": [
+            "NEUQUINA",
+            "NEUQUEN",
+            "RIO NEGRO",
+            "MENDOZA",
+            "LA PAMPA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gasoductos-transporte",
+      "eje": "energia",
+      "titulo": "Gasoductos de transporte (ENARGAS)",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/transporte-hidrocarburos-ductos-troncales-gasoductos",
+      "url": "http://datos.energia.gob.ar/dataset/8758101a-1e0d-413f-8cc5-83e21ece6391/resource/e3459bc5-4aaa-4065-9b06-c169fbd0ec74/download/gasoductos-de-transporte-enargas-.csv",
+      "tipo": "csv",
+      "salida": "datos/energia/gasoductos-transporte.csv"
+    },
+    {
+      "id": "rutas-nacionales",
+      "eje": "logistica",
+      "titulo": "Rutas nacionales de la zona",
+      "organismo": "Instituto Geográfico Nacional",
+      "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+      "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:vial_nacional&bbox={bbox}&srsName=EPSG:4326&outputFormat=application/json",
+      "tipo": "geojson",
+      "salida": "datos/logistica/rutas-nacionales.geojson"
+    },
+    {
+      "id": "rutas-provinciales",
+      "eje": "logistica",
+      "titulo": "Rutas provinciales de la zona",
+      "organismo": "Instituto Geográfico Nacional",
+      "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+      "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:vial_provincial&bbox={bbox}&srsName=EPSG:4326&outputFormat=application/json",
+      "tipo": "geojson",
+      "salida": "datos/logistica/rutas-provinciales.geojson"
+    },
+    {
+      "id": "localidades",
+      "eje": "comun",
+      "titulo": "Localidades y parajes de la zona (BAHRA)",
+      "organismo": "Instituto Geográfico Nacional",
+      "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+      "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:localidad_bahra&bbox={bbox}&srsName=EPSG:4326&outputFormat=application/json",
+      "tipo": "geojson",
+      "salida": "datos/comun/localidades.geojson"
+    },
+    {
+      "id": "ductos-res319",
+      "eje": "hse",
+      "titulo": "Ductos de hidrocarburos y agua declarados por las empresas (Res. 319/93)",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/instalaciones-hidrocarburos-ductos-res-319-93",
+      "url": "http://datos.energia.gob.ar/dataset/84681f81-dbbb-49eb-be30-e61778736ad9/resource/857bd3ad-9a8b-4cf9-8e25-a8bc73f3282f/download/instalaciones-hidrocarburos-ductos-res-319-93.csv",
+      "tipo": "csv",
+      "salida": "datos/hse/ductos-res319-neuquina.csv",
+      "filtros": [
+        {
+          "columnas": [
+            "cuenca",
+            "provincia"
+          ],
+          "contiene": [
+            "NEUQUINA",
+            "NEUQUEN",
+            "RIO NEGRO",
+            "MENDOZA",
+            "LA PAMPA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ductos-ign",
+      "eje": "hse",
+      "titulo": "Ductos de la cartografía nacional (gasoductos, oleoductos y líneas de conducción)",
+      "organismo": "Instituto Geográfico Nacional",
+      "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+      "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:lineas_de_estructura_asociada_ducto_subterraneo&bbox={bbox}&srsName=EPSG:4326&outputFormat=application/json",
+      "tipo": "geojson",
+      "salida": "datos/hse/ductos-ign.geojson"
+    },
+    {
+      "id": "cursos-de-agua",
+      "eje": "hse",
+      "titulo": "Ríos y arroyos permanentes de la zona",
+      "organismo": "Instituto Geográfico Nacional",
+      "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+      "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:lineas_de_aguas_continentales_perenne&bbox={bbox}&srsName=EPSG:4326&outputFormat=application/json",
+      "tipo": "geojson",
+      "salida": "datos/hse/cursos-de-agua.geojson"
+    },
+    {
+      "id": "espejos-de-agua",
+      "eje": "hse",
+      "titulo": "Lagos, embalses y lagunas permanentes de la zona",
+      "organismo": "Instituto Geográfico Nacional",
+      "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+      "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:areas_de_aguas_continentales_perenne&bbox={bbox}&srsName=EPSG:4326&outputFormat=application/json",
+      "tipo": "geojson",
+      "salida": "datos/hse/espejos-de-agua.geojson"
+    },
+    {
+      "id": "estudios-ambientales",
+      "eje": "hse",
+      "titulo": "Estudios ambientales presentados por las empresas",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/actividad-ambiental-petroleo-y-gas",
+      "url": "http://datos.energia.gob.ar/dataset/d961b791-19b5-4ada-a64c-66cba740f532/resource/7b8583fe-8994-4efa-9fbf-79c4a3f2f467/download/listado-de-estudios-ambientales.csv",
+      "tipo": "csv",
+      "salida": "datos/hse/estudios-ambientales.csv"
+    },
+    {
+      "id": "estudios-ambientales-ductos",
+      "eje": "hse",
+      "titulo": "Estudios ambientales de ductos",
+      "organismo": "Secretaría de Energía",
+      "licencia": "CC-BY-4.0",
+      "dataset": "https://datos.gob.ar/dataset/actividad-ambiental-petroleo-y-gas",
+      "url": "http://datos.energia.gob.ar/dataset/d961b791-19b5-4ada-a64c-66cba740f532/resource/ea46f616-1fb1-4f63-9e96-54bccd3065e8/download/listado-de-estudios-ambientales-ductos.csv",
+      "tipo": "csv",
+      "salida": "datos/hse/estudios-ambientales-ductos.csv"
+    }
+  ]
+}

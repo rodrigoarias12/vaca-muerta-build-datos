@@ -1,0 +1,141 @@
+{
+  "rutas-nacionales": {
+    "estado": "ok",
+    "archivo": "datos/logistica/rutas-nacionales.geojson",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:vial_nacional&bbox=-70.9,-40.6,-67.3,-35.4&srsName=EPSG:4326&outputFormat=application/json",
+    "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+    "organismo": "Instituto Geográfico Nacional",
+    "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+    "descargado": "2026-11-29T21:22:30+00:00",
+    "bytes": 492411,
+    "filas": 133,
+    "columnas": [
+      "gid",
+      "rtn",
+      "typ",
+      "rst",
+      "hct",
+      "fdc",
+      "sag"
+    ],
+    "avisos": []
+  },
+  "rutas-provinciales": {
+    "estado": "ok",
+    "archivo": "datos/logistica/rutas-provinciales.geojson",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:vial_provincial&bbox=-70.9,-40.6,-67.3,-35.4&srsName=EPSG:4326&outputFormat=application/json",
+    "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+    "organismo": "Instituto Geográfico Nacional",
+    "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+    "descargado": "2026-11-29T21:22:30+00:00",
+    "bytes": 1958695,
+    "filas": 392,
+    "columnas": [
+      "gid",
+      "rtn",
+      "typ",
+      "rst",
+      "hct",
+      "fdc",
+      "sag"
+    ],
+    "avisos": []
+  },
+  "localidades": {
+    "estado": "ok",
+    "archivo": "datos/comun/localidades.geojson",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:localidad_bahra&bbox=-70.9,-40.6,-67.3,-35.4&srsName=EPSG:4326&outputFormat=application/json",
+    "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+    "organismo": "Instituto Geográfico Nacional",
+    "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+    "descargado": "2026-11-29T21:24:26+00:00",
+    "bytes": 67156,
+    "filas": 113,
+    "columnas": [
+      "gid",
+      "cod_pcia",
+      "nom_pcia",
+      "cod_depto",
+      "nom_depto",
+      "cod_ase",
+      "fna",
+      "tipo_asent",
+      "cod_aglo",
+      "nom_aglo",
+      "cod_agl",
+      "nom_agl",
+      "lat_gd",
+      "long_gd",
+      "lat_gs",
+      "long_gs",
+      "fdc"
+    ],
+    "avisos": []
+  },
+  "ductos-ign": {
+    "estado": "ok",
+    "archivo": "datos/hse/ductos-ign.geojson",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:lineas_de_estructura_asociada_ducto_subterraneo&bbox=-70.9,-40.6,-67.3,-35.4&srsName=EPSG:4326&outputFormat=application/json",
+    "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+    "organismo": "Instituto Geográfico Nacional",
+    "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+    "descargado": "2026-11-29T21:22:30+00:00",
+    "bytes": 19752449,
+    "filas": 10684,
+    "columnas": [
+      "gid",
+      "entidad",
+      "objeto",
+      "fna",
+      "gna",
+      "nam",
+      "sag",
+      "fun",
+      "tdu",
+      "fdc"
+    ],
+    "avisos": []
+  },
+  "cursos-de-agua": {
+    "estado": "ok",
+    "archivo": "datos/hse/cursos-de-agua.geojson",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:lineas_de_aguas_continentales_perenne&bbox=-70.9,-40.6,-67.3,-35.4&srsName=EPSG:4326&outputFormat=application/json",
+    "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+    "organismo": "Instituto Geográfico Nacional",
+    "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+    "descargado": "2026-11-29T21:22:31+00:00",
+    "bytes": 14448141,
+    "filas": 10164,
+    "columnas": [
+      "gid",
+      "entidad",
+      "objeto",
+      "fna",
+      "gna",
+      "nam",
+      "sag"
+    ],
+    "avisos": []
+  },
+  "espejos-de-agua": {
+    "estado": "ok",
+    "archivo": "datos/hse/espejos-de-agua.geojson",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign:areas_de_aguas_continentales_perenne&bbox=-70.9,-40.6,-67.3,-35.4&srsName=EPSG:4326&outputFormat=application/json",
+    "dataset": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+    "organismo": "Instituto Geográfico Nacional",
+    "licencia": "IGN: libre y gratuita, citando la fuente y sin alterar la información",
+    "descargado": "2026-11-29T21:22:31+00:00",
+    "bytes": 1530527,
+    "filas": 675,
+    "columnas": [
+      "gid",
+      "entidad",
+      "objeto",
+      "fna",
+      "gna",
+      "nam",
+      "sag"
+    ],
+    "avisos": []
+  }
+}
